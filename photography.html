@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography Collections | Prince Photography</title>
+    <link rel="stylesheet" href="/landingpage/style.css">
+    <link rel="stylesheet" href="photography.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    
+
+
+    
+
+    <!-- Mobile Navbar -->
+<header class="mobile-navbar">
+  <div class="mobile-nav-container">
+    <a href="../../landingpage/index.html" class="mobile-logo-center">
+      <div class="logo-text-wrap-mobile">
+        <span class="logo-text-prince-mobile">PRINCE</span>
+        <span class="logo-text-photography-mobile">photography</span>
+      </div>
+    </a>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+
+<!-- Mobile Menu Overlay -->
+<div class="mobile-menu-overlay" id="mobileMenuOverlay">
+  <div class="mobile-menu-header">
+    <div class="logo-text-wrap-mobile">
+      <span class="logo-text-prince-mobile">PRINCE</span>
+      <span class="logo-text-photography-mobile">photography</span>
+    </div>
+    <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">
+      <span></span><span></span>
+    </button>
+  </div>
+  <ul class="nav-list">
+   <li><a href="../../landingpage/index.html" class="nav-item">Home</a></li>
+      <li><a href="../portfolio.html" class="nav-item">Portfolio</a></li>
+      <li><a href="../photography/photography.html" class="nav-item">Photography</a></li>
+      <li><a href="../photography/weddings/weddings.html" class="nav-item active">Weddings</a></li>
+      <li><a href="../../portfolio/photography/Corporate/Corporate.html" class="nav-item">Corporate</a></li>
+      <li><a href="../photography/studio-sessions/studio-sessions.html" class="nav-item">Studio Sessions</a></li>
+    <li><a href="../../landingpage/index.html#video" class="nav-item">Video Production</a></li>
+  </ul>
+  <a href="#book" class="btn-book-mobile">Book Now!</a>
+  <div class="mobile-menu-social">
+    <a href="#" aria-label="Instagram">IG</a>
+    <a href="#" aria-label="Behance">Be</a>
+    <a href="#" aria-label="Twitter">X</a>
+  </div>
+</div>
+
+
+<!-- GLASS SIDEBAR -->
+    <aside class="sidebar-float" id="sidebar">
+        <div class="sidebar-inner">
+            <div class="border-dot"></div>
+            <a href="../../landingpage/index.html" class="sidebar-logo">
+                <img src="LOGOO.png" alt="Prince Photography" class="logo-img">
+            </a>
+            <ul class="nav-list">
+                <li><a href="../../landingpage/index.html" class="nav-item">Home</a></li>
+                <li><a href="../portfolio.html" class="nav-item">Portfolio</a></li>
+                <li><a href="../photography.html" class="nav-item">Photography</a></li>
+                <li><a href="../photography/weddings/weddings.html" class="nav-item ">Weddings</a></li>
+                <li><a href="../Corporate/Corporate.html" class="nav-item">Corporate</a></li>
+                <li><a href="../studio-sessions/studio-sessions.html" class="nav-item">Studio Sessions</a></li>
+                <li><a href="../../landingpage/index.html#video" class="nav-item">Video Production</a></li>
+            </ul>
+            <a href="#book" class="btn-book-sidebar">Book Now!</a>
+            <div class="sidebar-social">
+                <a href="#" aria-label="Instagram">IG</a>
+                <a href="#" aria-label="Behance">Be</a>
+                <a href="#" aria-label="Twitter">X</a>
+            </div>
+        </div>
+    </aside>
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Photography Header -->
+        <section class="photography-header-section">
+            <div class="container">
+                <span class="section-label">Photography Collections</span>
+                <h1 class="photography-title">Every frame tells<br>a story</h1>
+                <p class="photography-desc">Browse our complete photography archive. From intimate family portraits to grand corporate events, each collection is curated with the same attention to light, emotion, and timeless craft.</p>
+            </div>
+        </section>
+
+        <!-- Filter Pills — Matching Actual Folder Names -->
+        <section class="filter-section">
+            <div class="container">
+                <div class="filter-pills" id="filterPills">
+                    <button class="filter-pill active" data-filter="all">Overview</button>
+                    <button class="filter-pill" data-filter="anniversaries">Anniversaries</button>
+                    <button class="filter-pill" data-filter="birthday-shoots">Birthday Shoots</button>
+                    <button class="filter-pill" data-filter="corporate">Corporate</button>
+                    <button class="filter-pill" data-filter="corporate-events">Corporate Events</button>
+                    <button class="filter-pill" data-filter="creative-concepts">Creative Concepts</button>
+                    <button class="filter-pill" data-filter="cultural-documentation">Cultural Documentation</button>
+                    <button class="filter-pill" data-filter="dowry-traditional">Dowry & Traditional</button>
+                    <button class="filter-pill" data-filter="events-coverage">Events Coverage</button>
+                    <button class="filter-pill" data-filter="family-portraits">Family Portraits</button>
+                    <button class="filter-pill" data-filter="graduations">Graduations</button>
+                    <button class="filter-pill" data-filter="headshots">Headshots</button>
+                    <button class="filter-pill" data-filter="introduction">Introduction</button>
+                    <button class="filter-pill" data-filter="maternity-newborn">Maternity & Newborn</button>
+                    <button class="filter-pill" data-filter="outdoor-sessions">Outdoor Sessions</button>
+                    <button class="filter-pill" data-filter="pre-wedding">Pre-Wedding</button>
+                    <button class="filter-pill" data-filter="ruracio">Ruracio</button>
+                    <button class="filter-pill" data-filter="weddings">Weddings</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collections Grid — All 17 Actual Folders -->
+        <section class="collections-section">
+            <div class="container">
+                <div class="collections-grid" id="collectionsGrid">
+                    
+                    <!-- 1. Anniversaries -->
+                    <a href="anniversaries/anniversary.html" class="collection-card" data-category="anniversaries">
+                        <div class="collection-image">
+                           <img src="S.jpg" alt="Anniversaries">
+                        </div>
+                        <div class="collection-overlay">
+                            <span class="collection-label">Collection</span>
+                            <h3 class="collection-name">Anniversaries</h3>
+                            <span class="collection-arrow">↗</span>
+                        </div>
+                    </a>
+
+<!-----------------Studio - sessions-->
+
+                           <a href="studio-sessions/studio-sessions.html" class="collection-card" data-category="birthday-shoots">
+                        <div class="collection-image">
+                            <img src="1.jpg" alt="Birthday Shoots">
+                        </div>
+                        <div class="collection-overlay">
+                            <span class="collection-label">collection</span>
+                            <h3 class="collection-name">studio-sessions</h3>
+                            <span class="collection-arrow">↗</span>
+                        </div>
+                    </a>
+
+
+
+                    <!-- 2. Birthday Shoots -->
+                    <a href="birthday shoots/birthday-shoots.html" class="collection-card" data-category="birthday-shoots">
+                        <div class="collection-image">
+                            <img src="1.jpg" alt="Birthday Shoots">
+                        </div>
+                        <div class="collection-overlay">
+                            <span class="collection-label">Collection</span>
+                            <h3 class="collection-name">Birthday Shoots</h3>
+                            <span class="collection-arrow">↗</span>
+                        </div>
+                    </a>
+
+                    <!-- 3. Corporate -->
+                    <a href="Corporate/Corporate.html" class="collection-card" data-category="corporate">
+                        <div class="collection-image">
+                            <img src="3.jpg" alt="Corporate">
+                        </div>
+                        <div class="collection-overlay">
+                            <span class="collection-label">Collection</span>
+                            <h3 class="collection-name">Corporate</h3>
+                            <span class="collection-arrow">↗</span>
+                        </div>
+                    </a>
+
+                    <!-- 4. Corporate Events -->
+                    <a href="corporate-events/index.html" class="collection-card" data-category="corporate-events">
+                        <div class="collection-image">
+                            <img src="4.jpg" alt="Corporate Events">
+                        </div>
+                        <div class="collection-overlay">
+                            <span class="collection-label">Collection</span>
+                            <h3 class="collection-name">Corporate Events</h3>
+                            <span class="collection-arrow">↗</span>
+                        </div>
+                    </a>
+
+                    <!-- 5. Creative Concepts -->
+                    <a href="creative-concepts/index.html" class="collection-card" data-category="creative-concepts">
+                        <div class="collection-image">
+                            <img src="S.jpg" alt="Creative Concepts">
+                        </div>
+                        <div class="collection-overlay">
+                            <span class="collection-label">Collection</span>
+                            <h3 class="collection-name">Creative Concepts</h3>
+                            <span class="collection-arrow">↗</span>
+                        </div>
+                    </a>
+
+                    <!-- 6. Cultural Documentation -->
+                    <a href="cultural-documentation/index.html" class="collection-card" data-category="cultural-documentation">
+                        <div class="collection-image">
+                            <img src="S.jpg" alt="Cultural Documentation">
+                        </div>
+                        <div class="collection-overlay">
+                            <span class="collection-label">Collection</span>
+                            <h3 class="collection-name">Cultural Documentation</h3>
+                            <span class="collection-arrow">↗</span>
+                        </div>
+                    </a>
+
+                    <!-- 7. Dowry & Traditional Ceremonies -->
+                    <a href="dowry-traditional-ceremonies/index.html" class="collection-card" data-category="dowry-traditional">
+                        <div class="collection-image">
+                            <img src="S.jpg" alt="Dowry & Traditional Ceremonies">
+                        </div>
+                        <div class="collection-overlay">
+                            <span class="collection-label">Collection</span>
+                            <h3 class="collection-name">Dowry & Traditional Ceremonies</h3>
+                            <span class="collection-arrow">↗</span>
+                        </div>
+                    </a>
+
+                    <!-- 8. Events Coverage -->
+                    <a href="events-coverage/index.html" class="collection-card" data-category="events-coverage">
+                        <div class="collection-image">
+                            <img src="S.jpg" alt="Events Coverage">
+                        </div>
+                        <div class="collection-overlay">
+                            <span class="collection-label">Collection</span>
+                            <h3 class="collection-name">Events Coverage</h3>
+                            <span class="collection-arrow">↗</span>
+                        </div>
+                    </a>
+
+                    <!-- 9. Family Portraits -->
+                    <a href="family-portraits/index.html" class="collection-card" data-category="family-portraits">
+                        <div class="collection-image">
+                            <img src="S.jpg" alt="Family Portraits">
+                        </div>
+                        <div class="collection-overlay">
+                            <span class="collection-label">Collection</span>
+                            <h3 class="collection-name">Family Portraits</h3>
+                            <span class="collection-arrow">↗</span>
+                        </div>
+                    </a>
+
+                    <!-- 10. Graduations -->
+                    <a href="graduations/index.html" class="collection-card" data-category="graduations">
+                        <div class="collection-image">
+                            <img src="S.jpg" alt="Graduations">
+                        </div>
+                        <div class="collection-overlay">
+                            <span class="collection-label">Collection</span>
+                            <h3 class="collection-name">Graduations</h3>
+                            <span class="collection-arrow">↗</span>
+                        </div>
+                    </a>
+
+                    <!-- 11. Headshots -->
+                    <a href="headshots/index.html" class="collection-card" data-category="headshots">
+                        <div class="collection-image">
+                            <img src="S.jpg" alt="Headshots">
+                        </div>
+                        <div class="collection-overlay">
+                            <span class="collection-label">Collection</span>
+                            <h3 class="collection-name">Headshots</h3>
+                            <span class="collection-arrow">↗</span>
+                        </div>
+                        
+                    </a>
+
+                    <!-- 12. Introduction -->
+                    <a href="introduction/index.html" class="collection-card" data-category="introduction">
+                        <div class="collection-image">
+                            <img src="S.jpg" alt="Introduction">
+                        </div>
+                        <div class="collection-overlay">
+                            <span class="collection-label">Collection</span>
+                            <h3 class="collection-name">Introduction</h3>
+                            <span class="collection-arrow">↗</span>
+                        </div>
+                    </a>
+
+                    <!-- 13. Maternity & Newborn -->
+                    <a href="Maternity & Newborn/Maternity & Newborn.html" class="collection-card" data-category="maternity-newborn">
+                        <div class="collection-image">
+                            <img src="new 2.jpg" alt="Maternity & Newborn">
+                        </div>
+                        <div class="collection-overlay">
+                            <span class="collection-label">Collection</span>
+                            <h3 class="collection-name">Maternity & Newborn</h3>
+                            <span class="collection-arrow">↗</span>
+                        </div>
+                    </a>
+
+                    <!-- 14. Outdoor Sessions -->
+                    <a href="outdoor-sessions/index.html" class="collection-card" data-category="outdoor-sessions">
+                        <div class="collection-image">
+                            <img src="S.jpg" alt="Outdoor Sessions">
+                        </div>
+                        <div class="collection-overlay">
+                            <span class="collection-label">Collection</span>
+                            <h3 class="collection-name">Outdoor Sessions</h3>
+                            <span class="collection-arrow">↗</span>
+                        </div>
+                    </a>
+
+                    <!-- 15. Pre-Wedding -->
+                    <a href="pre-wedding/index.html" class="collection-card" data-category="pre-wedding">
+                        <div class="collection-image">
+                            <img src="S.jpg" alt="Pre-Wedding">
+                        </div>
+                        <div class="collection-overlay">
+                            <span class="collection-label">Collection</span>
+                            <h3 class="collection-name">Pre-Wedding</h3>
+                            <span class="collection-arrow">↗</span>
+                        </div>
+                    </a>
+
+                    <!-- 16. Ruracio (Traditional Engagement) -->
+                    <a href="ruracio-traditional-engagement/index.html" class="collection-card" data-category="ruracio">
+                        <div class="collection-image">
+                            <img src="S.jpg" alt="Ruracio (Traditional Engagement)">
+                        </div>
+                        <div class="collection-overlay">
+                            <span class="collection-label">Collection</span>
+                            <h3 class="collection-name">Ruracio (Traditional Engagement)</h3>
+                            <span class="collection-arrow">↗</span>
+                        </div>
+                    </a>
+
+                    <!-- 17. Weddings -->
+                    <a href="weddings/index.html" class="collection-card" data-category="weddings">
+                        <div class="collection-image">
+                            <img src="S.jpg" alt="Weddings">
+                        </div>
+                        <div class="collection-overlay">
+                            <span class="collection-label">Collection</span>
+                            <h3 class="collection-name">Weddings</h3>
+                            <span class="collection-arrow">↗</span>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- ============================================ -->
+        <!-- ===== PORTFOLIO DIRECTORY SECTION ===== -->
+        <!-- ============================================ -->
+        <section class="portfolio-directory-section">
+            <div class="container">
+                <div class="portfolio-directory-card">
+                    <span class="portfolio-directory-label">Portfolio Directory</span>
+                    <h2 class="portfolio-directory-title">Explore every portfolio</h2>
+                    <p class="portfolio-directory-subtitle">Visit a dedicated page for each portfolio category.</p>
+
+                    <div class="portfolio-directory-grid">
+                        <a href="anniversaries/anniversary.html" class="portfolio-directory-item">
+                            <h3 class="portfolio-directory-item-name">Anniversaries</h3>
+                            <p class="portfolio-directory-item-desc">Celebrating love through the years</p>
+                        </a>
+                        <a href="birthday-shoots/index.html" class="portfolio-directory-item">
+                            <h3 class="portfolio-directory-item-name">Birthday Shoots</h3>
+                            <p class="portfolio-directory-item-desc">Milestone moments captured beautifully</p>
+                        </a>
+                        <a href="Corporate/Corporate.html" class="portfolio-directory-item">
+                            <h3 class="portfolio-directory-item-name">Corporate</h3>
+                            <p class="portfolio-directory-item-desc">Professional imagery for your brand</p>
+                        </a>
+                        <a href="corporate-events/index.html" class="portfolio-directory-item">
+                            <h3 class="portfolio-directory-item-name">Corporate Events</h3>
+                            <p class="portfolio-directory-item-desc">Conferences, launches, and galas</p>
+                        </a>
+                        <a href="creative-concepts/index.html" class="portfolio-directory-item">
+                            <h3 class="portfolio-directory-item-name">Creative Concepts</h3>
+                            <p class="portfolio-directory-item-desc">Artistic vision and experimental shoots</p>
+                        </a>
+                        <a href="cultural-documentation/index.html" class="portfolio-directory-item">
+                            <h3 class="portfolio-directory-item-name">Cultural Documentation</h3>
+                            <p class="portfolio-directory-item-desc">Heritage and tradition preserved</p>
+                        </a>
+                        <a href="dowry-traditional/index.html" class="portfolio-directory-item">
+                            <h3 class="portfolio-directory-item-name">Dowry & Traditional</h3>
+                            <p class="portfolio-directory-item-desc">Sacred ceremonies and rites</p>
+                        </a>
+                        <a href="events-coverage/index.html" class="portfolio-directory-item">
+                            <h3 class="portfolio-directory-item-name">Events Coverage</h3>
+                            <p class="portfolio-directory-item-desc">Every moment, every emotion</p>
+                        </a>
+                        <a href="family-portraits/index.html" class="portfolio-directory-item">
+                            <h3 class="portfolio-directory-item-name">Family Portraits</h3>
+                            <p class="portfolio-directory-item-desc">Serene maternity and family stories</p>
+                        </a>
+                        <a href="graduations/index.html" class="portfolio-directory-item">
+                            <h3 class="portfolio-directory-item-name">Graduations</h3>
+                            <p class="portfolio-directory-item-desc">Achievement and new beginnings</p>
+                        </a>
+                        <a href="headshots/index.html" class="portfolio-directory-item">
+                            <h3 class="portfolio-directory-item-name">Headshots</h3>
+                            <p class="portfolio-directory-item-desc">Professional portraits that stand out</p>
+                        </a>
+                        <a href="introduction/index.html" class="portfolio-directory-item">
+                            <h3 class="portfolio-directory-item-name">Introduction</h3>
+                            <p class="portfolio-directory-item-desc">First impressions that last</p>
+                        </a>
+                        <a href="maternity-newborn/index.html" class="portfolio-directory-item">
+                            <h3 class="portfolio-directory-item-name">Maternity & Newborn</h3>
+                            <p class="portfolio-directory-item-desc">The miracle of new life</p>
+                        </a>
+                        <a href="outdoor-sessions/index.html" class="portfolio-directory-item">
+                            <h3 class="portfolio-directory-item-name">Outdoor Sessions</h3>
+                            <p class="portfolio-directory-item-desc">Natural light, natural beauty</p>
+                        </a>
+                        <a href="pre-wedding/index.html" class="portfolio-directory-item">
+                            <h3 class="portfolio-directory-item-name">Pre-Wedding</h3>
+                            <p class="portfolio-directory-item-desc">Love stories before the big day</p>
+                        </a>
+                        <a href="ruracio/index.html" class="portfolio-directory-item">
+                            <h3 class="portfolio-directory-item-name">Ruracio</h3>
+                            <p class="portfolio-directory-item-desc">Traditional engagement ceremonies</p>
+                        </a>
+                        <a href="../photography/weddings/weddings.html" class="portfolio-directory-item">
+                            <h3 class="portfolio-directory-item-name">Weddings</h3>
+                            <p class="portfolio-directory-item-desc">Your forever moment captured</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- ===== STORY SPOTLIGHT SECTION ===== -->
+        <!-- ============================================ -->
+        <section class="story-spotlight-section">
+            <div class="story-spotlight-header">
+                <span class="story-spotlight-label">Story Spotlight</span>
+                <h2 class="story-spotlight-title">How these projects came alive</h2>
+                <p class="story-spotlight-desc">We archive the process notes behind our most requested commissions so you can see the collaboration before booking.</p>
+            </div>
+
+            <div class="story-spotlight-grid">
+                <a href="stories/intentional.html" class="story-card">
+                    <div class="story-card-image">
+                        <img src="assets/stories/story-1.jpg" alt="Intentional — Remy Majala">
+                        <span class="story-card-category">Photography</span>
+                    </div>
+                    <div class="story-card-content">
+                        <span class="story-card-meta">Remy Majala — June 24, 2022</span>
+                        <h3 class="story-card-title">Intentional</h3>
+                        <p class="story-card-excerpt">Remy Majala reflects on designing shoots that feel slow, honest, and emotionally intentional in a noisy world.</p>
+                        <span class="story-card-link">Read full story →</span>
+                    </div>
+                </a>
+
+                <a href="stories/madly-in-life.html" class="story-card">
+                    <div class="story-card-image">
+                        <img src="assets/stories/story-2.jpg" alt="Madly in Life with Love — Maxine Wabosha">
+                        <span class="story-card-category">Editorial</span>
+                    </div>
+                    <div class="story-card-content">
+                        <span class="story-card-meta">Maxine Wabosha — June 24, 2022</span>
+                        <h3 class="story-card-title">Madly in Life with Love</h3>
+                        <p class="story-card-excerpt">Maxine Wabosha invites us into a Kilifi residency where romance, laughter, and editorial polish intersect.</p>
+                        <span class="story-card-link">Read full story →</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- ===== CTA / CONTACT SECTION ===== -->
+        <!-- ============================================ -->
+        <section class="cta-section-photography">
+            <div class="container">
+                <div class="cta-card-photography">
+                    <div class="cta-content-photography">
+                        <span class="cta-label-photography">Limited Summer Residencies</span>
+                        <h2 class="cta-title-photography">Let's Create Together</h2>
+                        <p class="cta-desc-photography">Ready to start your project? Get in touch and let's discuss how we can bring your vision to life.</p>
+                        <a href="#book" class="cta-btn-photography">
+                            Contact Us
+                            <span class="cta-btn-arrow-photography">→</span>
+                        </a>
+                    </div>
+                    <div class="cta-contact-photography">
+                        <span class="cta-contact-label-photography">Direct Line</span>
+                        <a href="tel:+254704180693" class="cta-contact-item-photography">
+                            <span class="cta-contact-icon-photography">📞</span>
+                            <span class="cta-contact-text-photography">+254 704 180 693</span>
+                        </a>
+                        <a href="mailto:info@princephotography.co.ke" class="cta-contact-item-photography">
+                            <span class="cta-contact-icon-photography">✉</span>
+                            <span class="cta-contact-text-photography">info@princephotography.co.ke</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+ 
+
+
+
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-brand">
+                        <span class="logo-prince">PRINCE</span>
+                        <span class="logo-photography">photography</span>
+                    </div>
+                    <div class="footer-links">
+                        <a href="tel:+254704180693">+254 704 180 693</a>
+                        <a href="mailto:info@princephotography.co.ke">info@princephotography.co.ke</a>
+                    </div>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="Behance">Be</a>
+                        <a href="#" aria-label="Twitter">X</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                        <a href="../../../landingpage/index.html" class="nav-item">Home</a>
+                        <a href="../../portfolio.html" class="nav-item">Portfolio</a>
+                        <a href="../photography.html" class="nav-item">Photography</a>
+                        <a href="#book">Book Now</a>
+                    </div>
+                <div class="footer-bottom">
+                    <p>2026 © prince photography. All rights reserved.</p>
+                </div>
+            </div>
+            
+        </footer>
+
+    </main>
+
+    <script src="photography.js"></script>
+    <script>
+document.addEventListener('DOMContentLoaded', function() {
+    const btn = document.getElementById('mobileMenuBtn');
+    const close = document.getElementById('mobileMenuClose');
+    const overlay = document.getElementById('mobileMenuOverlay');
+
+    if (btn) btn.addEventListener('click', () => overlay.classList.add('active'));
+    if (close) close.addEventListener('click', () => overlay.classList.remove('active'));
+});
+</script>
+</body>
+</html>
